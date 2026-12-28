@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 183｜Dark Green Organic Corner Vignette: distils a photo's subject, outline and direction of movement into a small, asymmetric group of natural organic shapes — a few outlines, flat masses and flowing lines, sometimes supported by a sprig of leaves or flowers — gathered in one corner or along one edge, off-centre or slightly bleeding off, with the rest left as calm empty space. Cream, ivory and pale oat grounds are anchored by deep pine, ink and grey-green in the corner, with at most a touch of olive or a soft colour from the photo, and only a few thin serif or light sans words in charcoal. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-183 or asks for minimal botanical, corner-weighted, asymmetric whitespace graphics from a photo.",
-  "short_description": "深绿角隅自然图形：把照片主体概括成角落里一小组有机图形，奶油底色配深绿压角，大片留白",
+  "short_description": "松针绿小景·角隅构图·酒店房卡套：把照片主体概括成角落里一小组有机图形，奶油底色配深绿压角，大片留白",
   "zh-CN": {
-    "name": "深绿角隅自然图形",
+    "name": "松针绿小景·角隅构图·酒店房卡套",
+    "old_name": "深绿角隅自然图形",
+    "open": "你拍的满屏热闹，到它手里缩在底边和角落，换上深灰绿主调。奶油白大片空着，左上排着瘦长英文。",
+    "points": [
+      {
+        "title": "不封口的落地窗",
+        "text": "美术馆那张，女子身前有根极细的暖灰竖线。这根窗框竖到一半就收笔，右边那根隐进树枝里。上面没封顶，厚墙的闷堵散了，却还留着隔窗望院的界限。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "雾里的大桥收成明信片",
+        "text": "金门大桥那张，摄影师与远处桥塔隔雾相望。霞光与海面褪进暖米底，近坡涂成深松针绿。晃眼的海湾一下静了，靠坡上那块深绿压住一角，像张手绘明信片，写两句就能寄。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "大片奶油白和细瘦文字负责托底，先把空间撑开。聚在一侧或角落的小图形负责抢眼，靠深灰绿和原图柔和色点睛。提示词里定好浅底配深角就行。",
+    "trick_prompt": "奶油白明亮基底大面积留白，主体概括为小图形聚在一侧或角落，非对称构图；深松针绿定住重心，配少量原图柔和色；留白处排少量细瘦灰黑字。",
+    "when": "背景杂乱但主角清楚的照片：花店里的一束花、雪街上的公交，或者山坡上远眺的人。",
     "tagline": "把照片主体概括成角落里的一小组自然图形，奶油底上用深绿压住一角。",
     "look": "照片的主体、轮廓和走势被概括成少量轮廓、块面和线条，组成一小组自然有机的图形，集中在画面一角或一侧，可以偏心、贴边或轻微出界，其余是大片安静的留白。可以加极少的枝叶或花材作承托，但不会把每张照片都变成花束。底色是奶油白、象牙白、浅燕麦色，用深松针绿、墨绿、灰绿压住角落，偶尔点一点橄榄绿或原图里柔和的辨识色。文字只有几个细瘦的衬线或轻量无衬线字，用黑灰色，远远地放在留白里。",
     "traits": [
