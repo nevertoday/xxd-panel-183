@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 183｜Dark Green Organic Corner Vignette: distils a photo's subject, outline and direction of movement into a small, asymmetric group of natural organic shapes — a few outlines, flat masses and flowing lines, sometimes supported by a sprig of leaves or flowers — gathered in one corner or along one edge, off-centre or slightly bleeding off, with the rest left as calm empty space. Cream, ivory and pale oat grounds are anchored by deep pine, ink and grey-green in the corner, with at most a touch of olive or a soft colour from the photo, and only a few thin serif or light sans words in charcoal. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-183 or asks for minimal botanical, corner-weighted, asymmetric whitespace graphics from a photo.",
+  "skill_description": "XXD Panel 183｜Pine Green Vignette · Corner Layout · Hotel Key Card Sleeve: distils a photo's subject, outline and direction of movement into a small, asymmetric group of natural organic shapes — a few outlines, flat masses and flowing lines, sometimes supported by a sprig of leaves or flowers — gathered in one corner or along one edge, off-centre or slightly bleeding off, with the rest left as calm empty space. Cream, ivory and pale oat grounds are anchored by deep pine, ink and grey-green in the corner, with at most a touch of olive or a soft colour from the photo, and only a few thin serif or light sans words in charcoal. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-183 or asks for minimal botanical, corner-weighted, asymmetric whitespace graphics from a photo. Formerly Dark Green Organic Corner Vignette.",
   "short_description": "松针绿小景·角隅构图·酒店房卡套：把照片主体概括成角落里一小组有机图形，奶油底色配深绿压角，大片留白",
   "zh-CN": {
     "name": "松针绿小景·角隅构图·酒店房卡套",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Dark Green Organic Corner Vignette",
+    "name": "Pine Green Vignette · Corner Layout · Hotel Key Card Sleeve",
+    "old_name": "Dark Green Organic Corner Vignette",
+    "open": "A photo packed with activity gets pulled down to the bottom edge and corners, with deep grey-green taking over. Creamy white space opens up, while slender English lettering sits at the upper left.",
+    "points": [
+      {
+        "title": "A window with no top",
+        "text": "In the gallery image, a very fine warm-grey vertical line runs in front of the person. The window frame stops halfway up, while the line on the right disappears into the branches. With no top to close it off, the heavy wall feels less boxed in, while the glass still marks the boundary between the viewer and the courtyard.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "A bridge in the mist, postcard-sized",
+        "text": "In the Golden Gate Bridge image, the photographer faces the distant bridge tower across the fog. The glow in the sky and the water fade into a warm beige ground, while the near slope turns deep pine green. The dazzling bay suddenly goes quiet; that patch of dark green on the slope pins down one corner, like a hand-drawn postcard ready for a couple of sentences.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "A broad field of creamy white and slender lettering gives the layout room to breathe. Small shapes gathered to one side or in a corner catch the eye, anchored by deep grey-green and a few soft colours from the original. In the prompt, simply set a light ground against a dark corner.",
+    "trick_prompt": "Large areas of creamy white, bright ground left open; simplify the subject into small shapes gathered to one side or in a corner; asymmetrical composition; deep pine green anchors the balance, with a few soft colours from the original; a small amount of slender charcoal-grey lettering placed in the open space.",
+    "when": "Photos with a clear subject against a busy background: a bunch of flowers in a florist's shop, a bus on a snowy street, or a person looking out from a hillside.",
     "tagline": "Distils a photo's subject into a small cluster of natural shapes in one corner, anchored by deep green.",
     "look": "The subject, outline and direction of movement in your photo become a few outlines, flat masses and lines, grouped as a small cluster of natural organic shapes in one corner or along one side; it can sit off-centre, touch the edge or run slightly off it, while the rest stays calm and empty. A sprig of leaves or flowers may support it, but not every photo is turned into a bouquet. The ground is cream, ivory or pale oat, the corner is weighted with deep pine, ink green or grey-green, and at most a touch of olive or a soft colour from the photo is added. Text is just a few thin serif or light sans-serif words in charcoal, placed well away in the whitespace.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "深緑のコーナー有機図形",
-    "tagline": "写真の主役を角に寄せた小さな自然図形にまとめ、クリーム地を深緑で引き締めます。",
+    "name": "松葉色の小景・隅寄せ構図・ホテルのカードキーケース",
+    "old_name": "深緑のコーナー有機図形",
+    "open": "写真のにぎやかな景色を、画面の下端と隅にぎゅっと寄せ、深い灰緑を主役の色にします。クリーム色の余白を大きく取り、左上には細長い英字を並べます。",
+    "points": [
+      {
+        "title": "上が開いた窓",
+        "text": "美術館の絵では、人の前にとても細い、暖かみのある灰色の縦線があります。窓枠の線は半分ほどの高さで止まり、右側の線は枝の中に隠れています。上を閉じないことで厚い壁の圧迫感がほどけ、それでも窓越しに庭を見る境目は残ります。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "霧の大橋をポストカードに",
+        "text": "ゴールデンゲートブリッジの絵では、写真を撮る人が、霧の向こうにある橋の塔を眺めています。夕焼けと海面は暖かなベージュ色の地に溶け、手前の斜面は深い松の緑で塗られています。眩しい湾がすっと静まり、斜面の深緑が隅を押さえています。手描きのポストカードのようで、二言ほど書けば送れます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "クリーム色の余白と細身の文字で、まず空間を広く見せます。片側や隅に集めた小さな図形が目を引き、深い灰緑に元写真のやわらかな色を少し添えてポイントを作ります。プロンプトでは、明るい地に濃い色を隅へ置くと決めておけば十分です。",
+    "trick_prompt": "明るいクリーム色の地を広く取り、余白を大きく残す。主役は片側または隅に集まる小さな図形としてまとめ、非対称な構図にする。深い松の緑で重心を定め、元写真のやわらかな色を少量添える。余白には細身の灰黒色の文字を少しだけ配置する。",
+    "when": "背景は雑然としていても、主役がはっきりした写真に向いています。花屋の花束、雪の街を走るバス、山腹から遠くを眺める人などです。",
+    "tagline": "写真の主役を、隅に寄せた小さな自然の形のまとまりに。クリーム色の地を深緑で引き締めます。",
     "look": "写真の主役、輪郭、流れを少ない輪郭線や面、線に置き換え、自然な有機形の小さなまとまりとして画面の角か片側に集めます。中心を外したり、端に寄せたり、少しはみ出したりしてもよく、残りは静かな余白です。枝葉や花材をごく少し添えて支えることもありますが、すべての写真を花束にはしません。地はクリーム白、アイボリー、淡いオートミール色で、角を深い松葉色、墨緑、灰緑で押さえ、オリーブや写真の柔らかな特徴色をほんの少し加えます。文字は細いセリフ体か軽いサンセリフ体を数語だけ、黒に近いグレーで余白の離れた位置に置きます。",
     "traits": [
-      "角の構図",
-      "非対称の余白",
-      "自然の有機形",
-      "クリームの地",
-      "深緑の重し"
+      "隅寄せ構図",
+      "非対称な余白",
+      "自然な有機形",
+      "クリーム色の地",
+      "深緑で隅を押さえる"
     ],
     "good": [
       "輪郭や流れがはっきりした単一の主役：一輪の花、一羽の鳥、山の稜線、横向きの人",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "짙은 녹색 모서리 유기 그래픽",
-    "tagline": "사진의 주인공을 한쪽 모서리의 작은 자연 형태로 모으고, 크림색 바탕을 짙은 녹색으로 눌러 줍니다.",
+    "name": "솔잎빛 풍경 · 모서리 구도 · 호텔 키 카드 케이스",
+    "old_name": "짙은 녹색 모서리 유기 그래픽",
+    "open": "사진 속 화면 가득한 북적임이 이 그림에서는 아래쪽과 모서리에 작게 모이고, 짙은 회녹색으로 바뀌어요. 크림색 여백을 넓게 두고, 왼쪽 위에는 가늘고 길쭉한 영문을 배치했어요.",
+    "points": [
+      {
+        "title": "위가 열린 통유리창",
+        "text": "미술관 그림에서는 사람 앞에 아주 가느다란 웜그레이 세로선이 있어요. 이 창틀은 중간쯤에서 끝나고, 오른쪽 선은 나뭇가지 속으로 숨어요. 위쪽을 막지 않아 두꺼운 벽의 답답함은 덜고, 창 너머로 정원을 보는 경계는 남겼어요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "안개 속 큰 다리가 엽서가 돼요",
+        "text": "금문교 그림에서는 사진가와 멀리 보이는 다리 주탑이 안개를 사이에 두고 마주 봐요. 노을빛과 바다는 따뜻한 베이지 바탕에 스며들고, 가까운 비탈은 짙은 솔잎 초록으로 칠했어요. 눈부시던 만이 단숨에 고요해지고, 비탈의 짙은 초록이 한쪽 모서리를 눌러줘 손으로 그린 엽서 같아요. 두 문장 적으면 부칠 수 있을 것 같아요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "넓은 크림색 여백과 가느다란 글자가 먼저 공간을 탁 트이게 해줘요. 한쪽이나 모서리에 모인 작은 그림이 시선을 끌고, 짙은 회녹색에 원본의 부드러운 색을 조금 더해 마무리해요. 프롬프트에는 밝은 바탕에 짙은 모서리를 조합하면 돼요.",
+    "trick_prompt": "밝은 크림색 바탕을 넓게 비우고, 주제를 한쪽이나 모서리에 모인 작은 그림으로 간결하게 표현한 비대칭 구도; 짙은 솔잎 초록으로 중심을 잡고 원본의 부드러운 색을 조금 더하기; 여백에는 가늘고 긴 회흑색 글자를 조금 배치하기.",
+    "when": "배경은 복잡하지만 주인공이 또렷한 사진에 써보세요. 꽃집의 꽃 한 다발, 눈 내린 거리의 버스, 또는 산비탈에서 멀리 바라보는 사람 같은 장면이요.",
+    "tagline": "사진의 주제를 모서리 한쪽에 모인 작은 자연 형태로 간결하게 표현하고, 크림색 바탕 한쪽을 짙은 초록으로 눌러줘요.",
     "look": "사진의 주인공, 윤곽, 흐름을 적은 수의 윤곽선, 면, 선으로 줄여 자연스러운 유기 형태의 작은 무리로 만들고 화면 한 모서리나 한쪽에 모읍니다. 중심에서 비켜나거나 가장자리에 붙거나 살짝 넘어가도 되고, 나머지는 고요한 여백으로 남깁니다. 잎이나 꽃을 조금 곁들여 받쳐 줄 수 있지만 모든 사진을 꽃다발로 바꾸지는 않습니다. 바탕은 크림색, 아이보리, 연한 귀리색이고 모서리를 짙은 솔잎색, 먹녹색, 회녹색으로 누르며 올리브색이나 사진 속 부드러운 특징색을 아주 조금만 더합니다. 글자는 가는 세리프나 가벼운 산세리프 몇 단어를 검회색으로 여백 멀리에 둡니다.",
     "traits": [
       "모서리 구도",
       "비대칭 여백",
-      "자연 유기 형태",
+      "자연스러운 유기적 형태",
       "크림색 바탕",
-      "짙은 녹색 무게"
+      "짙은 초록으로 모서리 잡기"
     ],
     "good": [
       "윤곽이나 흐름이 분명한 하나의 주인공: 꽃 한 송이, 새 한 마리, 산 능선, 옆모습의 사람",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "تكوين عضوي أخضر في الزاوية",
-    "tagline": "يختزل عنصر الصورة في مجموعة صغيرة من الأشكال الطبيعية في إحدى الزوايا، يثبّتها أخضر داكن فوق أرضية كريمية.",
+    "name": "مشهد صغير بأخضر الصنوبر · تكوين في الزاوية · غلاف بطاقة فندق",
+    "old_name": "تكوين عضوي أخضر في الزاوية",
+    "open": "يُختزل المشهد المزدحم في الصورة إلى مساحة صغيرة عند الحافة السفلية وفي الزاوية، ويتحول لونه الأساسي إلى أخضر رمادي داكن. تُترك مساحة واسعة بلون كريمي فاتح، وتُرصّ في أعلى اليسار حروف إنجليزية نحيلة.",
+    "points": [
+      {
+        "title": "نافذة ممتدة بلا إطار علوي",
+        "text": "في صورة المعرض الفني، يظهر أمام الشخص خط رأسي دقيق بلون رمادي دافئ. يمتد إطار النافذة إلى منتصفها ثم ينتهي، ويختفي الخط الأيمن بين الأغصان. ولا يكتمل إطار النافذة من الأعلى؛ فيزول شعور الجدار الثقيل، ويبقى الحد الفاصل بين الداخل والفناء.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "جسر في الضباب يصير بطاقة بريدية",
+        "text": "في صورة جسر البوابة الذهبية، يتواجه الشخص الذي يلتقط الصورة وبرج الجسر البعيد عبر الضباب. تتلاشى ألوان الشفق وسطح البحر إلى خلفية بلون بيج دافئ، ويظهر المنحدر القريب بلون أخضر الصنوبر الداكن. يهدأ الخليج الذي يخطف النظر فجأة؛ وتمنح البقعة الخضراء الداكنة على المنحدر زاوية الصورة ثباتاً بصرياً، كأنها بطاقة بريدية مرسومة باليد، لا ينقصها سوى سطرين لتُرسل.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "تسند المساحة الكريمية الواسعة والكلمات الرفيعة التصميم، وتفتح المكان أولاً. أما الأشكال الصغيرة المتجمعة في جانب أو زاوية فتجذب العين، ويبرزها أخضر رمادي داكن ولمسات هادئة من ألوان الصورة الأصلية. يكفي أن يحدد الموجّه خلفية فاتحة وزاوية داكنة.",
+    "trick_prompt": "مساحة واسعة خالية على خلفية مضيئة بلون كريمي، اختزال العنصر الرئيسي إلى أشكال صغيرة متجمعة في جانب أو زاوية، تكوين غير متماثل؛ أخضر الصنوبر الداكن يثبت مركز الثقل، مع قليل من الألوان الهادئة في الصورة الأصلية؛ كلمات قليلة رفيعة رمادية سوداء مرتبة في المساحة الخالية.",
+    "when": "صور ذات خلفية مزدحمة وعنصر رئيسي واضح: باقة زهور في متجر زهور، حافلة في شارع ثلجي، أو شخص يطلّ من على منحدر.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى مجموعة صغيرة من الأشكال الطبيعية في إحدى الزوايا، ويبرز زاويةً من خلفية كريمية بالأخضر الداكن.",
     "look": "يتحول العنصر وحدوده واتجاه حركته في صورتك إلى خطوط خارجية وكتل مسطحة وخطوط قليلة، تتجمع في مجموعة صغيرة من الأشكال العضوية الطبيعية في زاوية واحدة أو على أحد الجوانب؛ قد تبتعد عن المركز أو تلامس الحافة أو تتجاوزها قليلاً، ويبقى الباقي فراغاً هادئاً. قد يسندها غصن أوراق أو زهور، لكن لا تتحول كل صورة إلى باقة. الأرضية بلون الكريم أو العاجي أو الشوفان الفاتح، وتُثقَّل الزاوية بأخضر الصنوبر الداكن والأخضر الحبري والأخضر الرمادي، مع لمسة زيتونية أو لون ناعم من الصورة على الأكثر. النص كلمات قليلة بخط رفيع مذيَّل أو خط خفيف غير مذيَّل بلون رمادي فحمي، بعيداً داخل الفراغ.",
     "traits": [
       "تكوين في الزاوية",
-      "فراغ غير متماثل",
+      "مساحة سلبية غير متماثلة",
       "أشكال عضوية",
-      "أرضية كريمية",
-      "ثقل أخضر داكن"
+      "خلفية كريمية",
+      "أخضر داكن يرسّخ الزاوية بصرياً"
     ],
     "good": [
       "عنصر واحد واضح الحدود أو الاتجاه: ساق زهرة، طائر، خط قمة جبل، شخص من الجانب",

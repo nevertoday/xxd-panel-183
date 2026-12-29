@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 183｜Dark Green Organic Corner Vignette
+# XXD Panel 183｜Pine Green Vignette · Corner Layout · Hotel Key Card Sleeve
 
 **Distils a photo's subject into a small cluster of natural shapes in one corner, anchored by deep green.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A photo packed with activity gets pulled down to the bottom edge and corners, with deep grey-green taking over. Creamy white space opens up, while slender English lettering sits at the upper left.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="A window with no top"><br><strong>A window with no top</strong><br>In the gallery image, a very fine warm-grey vertical line runs in front of the person. The window frame stops halfway up, while the line on the right disappears into the branches. With no top to close it off, the heavy wall feels less boxed in, while the glass still marks the boundary between the viewer and the courtyard.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A bridge in the mist, postcard-sized"><br><strong>A bridge in the mist, postcard-sized</strong><br>In the Golden Gate Bridge image, the photographer faces the distant bridge tower across the fog. The glow in the sky and the water fade into a warm beige ground, while the near slope turns deep pine green. The dazzling bay suddenly goes quiet; that patch of dark green on the slope pins down one corner, like a hand-drawn postcard ready for a couple of sentences.</td>
+  </tr>
+</table>
+
+**Steal this trick:** A broad field of creamy white and slender lettering gives the layout room to breathe. Small shapes gathered to one side or in a corner catch the eye, anchored by deep grey-green and a few soft colours from the original. In the prompt, simply set a light ground against a dark corner.
+
+Copy this line:
+
+> Large areas of creamy white, bright ground left open; simplify the subject into small shapes gathered to one side or in a corner; asymmetrical composition; deep pine green anchors the balance, with a few soft colours from the original; a small amount of slender charcoal-grey lettering placed in the open space.
+
+**When to use it:** Photos with a clear subject against a busy background: a bunch of flowers in a florist's shop, a bus on a snowy street, or a person looking out from a hillside.
+
+**Formerly:** Dark Green Organic Corner Vignette<br>**Keywords:** Corner composition · Asymmetric whitespace · Organic shapes · Cream ground · Deep green anchor
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 183 prompt.
 
-- **What it looks like:** The subject, outline and direction of movement in your photo become a few outlines, flat masses and lines, grouped as a small cluster of natural organic shapes in one corner or along one side; it can sit off-centre, touch the edge or run slightly off it, while the rest stays calm and empty. A sprig of leaves or flowers may support it, but not every photo is turned into a bouquet. The ground is cream, ivory or pale oat, the corner is weighted with deep pine, ink green or grey-green, and at most a touch of olive or a soft colour from the photo is added. Text is just a few thin serif or light sans-serif words in charcoal, placed well away in the whitespace.
-- **Keywords:** Corner composition · Asymmetric whitespace · Organic shapes · Cream ground · Deep green anchor
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
